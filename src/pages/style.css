@@ -1,0 +1,9 @@
+.dropdown-searchPost .ant-dropdown-menu {
+  max-height: 274px !important;
+  overflow-y: auto;
+}
+.dropdown-searchPost .ant-dropdown-menu-item {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  background-color: #fff;
+}
